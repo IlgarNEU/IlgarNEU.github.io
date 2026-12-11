@@ -1,0 +1,111 @@
+cv:
+  name: Ilgar Mammadov
+  label: PhD Student in Computer Science
+  email: mammadov.i@northeastern.edu
+  location: Boston, MA
+  image: ""
+  summary: PhD student at Northeastern University working on Internet measurement, network reliability and routing, and the privacy and security of IoT systems.
+
+  social_networks:
+    - network: LinkedIn
+      username: ilgarmammadov
+
+  sections:
+    Education:
+      - institution: Northeastern University
+        location: Boston, MA
+        url: https://www.khoury.northeastern.edu/
+        area: Computer Science
+        studyType: PhD
+        start_date: 2025-09
+        end_date: 2030-05
+        score: "GPA 4.0/4.0"
+        highlights:
+          - "Advisor: Prof. David Choffnes"
+          - "Research: Internet measurement; network privacy and security of IoT systems"
+
+      - institution: Columbia University
+        location: New York, NY
+        area: Computer Engineering
+        studyType: MS
+        start_date: 2023-08
+        end_date: 2025-05
+        score: "GPA 3.8/4.0"
+        highlights:
+          - "MS Research Award in Internet Measurements and Networks (advised by Prof. Ethan Katz-Bassett)"
+          - "Advanced Master's Research certification"
+
+      - institution: Baku Higher Oil School
+        location: Baku, Azerbaijan
+        area: Process Automation Engineering
+        studyType: BS with Honors
+        start_date: 2018-09
+        end_date: 2023-06
+        score: "GPA 95.3/100"
+        highlights:
+          - "Presidential Scholarship; maximum entrance score (700/700)"
+          - "Erasmus+ exchange in Electrical and Electronics Engineering, University of West Attica, Athens, Greece"
+
+    Research Experience:
+      - company: Northeastern University
+        position: Research Assistant, Internet Measurement and IoT Privacy
+        location: Boston, MA
+        start_date: 2025-09
+        end_date: present
+        highlights:
+          - "Led a privacy analysis of Automatic Content Recognition (ACR) on U.S. smart TVs; first-author paper accepted to PoPETs 2027."
+          - "Study nationwide U.S. Internet outages using National Internet Observatory (NIO) data, collected with participant consent from mobile devices."
+
+      - company: Columbia University
+        position: Research Assistant, Internet Measurement and Networking
+        location: New York, NY
+        start_date: 2024-03
+        end_date: 2025-05
+        highlights:
+          - "Programmed a PISA switch in P4 to upgrade the lab's data-collection pipeline into a continuous 24/7 system."
+          - "Automated DNS traffic collection on a programmable router and analyzed inefficiencies in how platforms use DNS parameters."
+          - "Ran RIPE Atlas measurements to evaluate a system that optimizes BGP configurations for cloud ingress routing."
+          - "Inferred viewer quality of experience from encrypted traces during Netflix's largest live events (Paul vs. Tyson, NFL Christmas Gameday)."
+
+    Awards:
+      - title: Best Paper Award, ACM CoNEXT
+        date: 2025-12
+        awarder: ACM CoNEXT 2025
+      - title: MS Research Award in Internet Measurements and Networks
+        date: 2025-05
+        awarder: Columbia University
+      - title: 2nd Place, Teknofest International Robotics Competition
+        date: 2022-05
+        awarder: Teknofest
+      - title: 1st Place and $6,000 investment, EdTech Azerbaijan Startup Competition
+        date: 2022-01
+        awarder: Ministry of Education of Azerbaijan
+      - title: Presidential Scholarship
+        date: 2018-09
+        awarder: Republic of Azerbaijan
+
+    Projects:
+      - name: Embedded Network Switch
+        summary: Course project, Columbia University. Built a network switch on an FPGA in SystemVerilog, with a companion software simulation in Python.
+        start_date: 2024-02
+        end_date: 2024-05
+      - name: Smart Posture Detection Chair
+        summary: Course project, Columbia University. Built a posture-detecting chair with an ESP32 microcontroller, Python, and machine-learning classifiers.
+        start_date: 2023-09
+        end_date: 2023-12
+      - name: Hexapod Robot
+        summary: Teknofest International Robotics Competition (2nd place). Programmed Raspberry Pi and Arduino controllers in Python, Flask, and C++ to stream sensor data and video to a web interface.
+        start_date: 2022-02
+        end_date: 2022-05
+      - name: Plagiarism Checker
+        summary: EdTech Azerbaijan Startup Competition (1st place, team lead). Built plagiarism-checking and documentation-portal software.
+        start_date: 2021-11
+        end_date: 2022-01
+
+    Skills:
+      - name: Programming
+        keywords: "Python, C++, MATLAB, P4, SystemVerilog, Flask"
+      - name: Networking and measurement
+        keywords: "BGP, DNS, RIPE Atlas, packet-trace analysis, programmable switches (PISA)"
+      - name: Hardware
+        keywords: "FPGA, Raspberry Pi, Arduino, ESP32"

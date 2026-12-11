@@ -1,0 +1,20 @@
+# Colored venue badges shown next to publications (matched to the "abbr" field in papers.bib).
+"PoPETs":
+  url: https://petsymposium.org/
+  color: "#6a1b9a"
+
+"CoNEXT":
+  url: https://conferences.sigcomm.org/
+  color: "#00369f"
+
+"SIGMETRICS":
+  url: https://www.sigmetrics.org/
+  color: "#00695c"
+
+"IMC Poster":
+  url: https://conferences.sigcomm.org/
+  color: "#1565c0"
+
+"VLDB BioDMS":
+  url: https://vldb.org/
+  color: "#b45309"

@@ -1,0 +1,8 @@
+# Social links shown on the About page, in this order.
+# Key names follow the jekyll-socials plugin: https://github.com/george-gca/jekyll-socials
+email: mammadov.i@northeastern.edu
+cv_pdf: /assets/pdf/Ilgar_Mammadov_CV.pdf # upload your CV PDF to this path
+linkedin_username: ilgarmammadov
+# scholar_userid: XXXXXXXXXXXX # your Google Scholar ID, the part after "user=" in your profile URL
+# github_username: your-github-username
+# orcid_id: 0000-0000-0000-0000

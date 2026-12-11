@@ -1,0 +1,7 @@
+# Links co-author names in your publication list to their websites.
+# Key = last name in lowercase. Example:
+#
+# "choffnes":
+#   - firstname: ["David", "D."]
+#     url: https://example.com
+{}
