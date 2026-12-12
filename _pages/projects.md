@@ -1,6 +1,6 @@
 ---
 layout: page
-title: projects
+title: Projects
 permalink: /projects/
 description: Research projects in Internet measurement, reliability, and IoT privacy.
 nav: true
