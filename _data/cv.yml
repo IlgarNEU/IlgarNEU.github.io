@@ -65,7 +65,6 @@ cv:
           - "Programmed a PISA switch in P4 to upgrade the lab's data-collection pipeline into a continuous 24/7 system."
           - "Automated DNS traffic collection on a programmable router and analyzed inefficiencies in how platforms use DNS parameters."
           - "Ran RIPE Atlas measurements to evaluate a system that optimizes BGP configurations for cloud ingress routing."
-          - "Inferred viewer quality of experience from encrypted traces during Netflix's largest live events (Paul vs. Tyson, NFL Christmas Gameday)."
 
     Awards:
       - title: Best Paper Award, ACM CoNEXT
