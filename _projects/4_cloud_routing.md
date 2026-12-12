@@ -1,15 +1,15 @@
 ---
 layout: page
 title: Cloud ingress routing
-description: Evaluating BGP configurations for cloud and content providers
+description: Optimizing how cloud and content providers route user traffic
 importance: 2
 category: MS research
 ---
 
-Large cloud and content providers must route user traffic across a constantly changing public Internet. To handle surges and failures, they often over-provision capacity or fall back on emergency systems.
+Large cloud and content providers must route user traffic across a constantly changing public Internet. To handle traffic surges and failures, they often over-provision capacity or fall back on emergency systems.
 
-I ran measurements on the **RIPE Atlas** platform to evaluate a system that proactively optimizes BGP configurations for cloud ingress routing, balancing latency, cost, and capacity at the same time.
+This project explores a proactive alternative: optimizing BGP configurations ahead of time so that providers can meet their routing goals, such as latency, cost, and capacity, at the same time. I ran measurements on the **RIPE Atlas** platform to evaluate the approach under real Internet conditions.
 
-Related work from Prof. Ethan Katz-Bassett's lab on cloud routing appeared at ACM CoNEXT 2025, where our paper received the **Best Paper Award**.
+This work will appear at **USENIX NSDI 2027**. More details will follow once the paper is published.
 
-{% bibliography --query @*[key=zhu2025pareto]* %}
+{% bibliography --query @*[key=koch2027sculptor]* %}
